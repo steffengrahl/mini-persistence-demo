@@ -4,15 +4,21 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "48ffa54c371144da68d8360d067a549c",
+    "content-hash": "58c12ef590a75ce7c9e4763e78a055ff",
     "packages": [
         {
             "name": "steffengrahl/mini-persistence",
-            "version": "dev-main",
+            "version": "v1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/steffengrahl/mini-persistence.git",
+                "reference": "975c6518e877c6511d33b0f7e8672493a4bc6525"
+            },
             "dist": {
-                "type": "path",
-                "url": "../package",
-                "reference": "0e92037e0b025def848e8ba1084d501f0cdd3487"
+                "type": "zip",
+                "url": "https://api.github.com/repos/steffengrahl/mini-persistence/zipball/975c6518e877c6511d33b0f7e8672493a4bc6525",
+                "reference": "975c6518e877c6511d33b0f7e8672493a4bc6525",
+                "shasum": ""
             },
             "require": {
                 "ext-pdo": "*",
@@ -26,30 +32,26 @@
             "type": "library",
             "autoload": {
                 "psr-4": {
-                    "Steffengrahl\\MiniPersistence\\": "src/"
+                    "MiniPersistence\\": "src/"
                 }
             },
-            "autoload-dev": {
-                "psr-4": {
-                    "Steffengrahl\\MiniPersistence\\Tests\\": "tests/"
-                }
-            },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
             "description": "A minimal persistence library.",
-            "transport-options": {
-                "symlink": true,
-                "relative": true
-            }
+            "support": {
+                "issues": "https://github.com/steffengrahl/mini-persistence/issues",
+                "source": "https://github.com/steffengrahl/mini-persistence/tree/v1.0.0"
+            },
+            "time": "2026-12-29T09:00:37+00:00",
+            "published-time": "2026-12-29T09:10:33+00:00"
         }
     ],
     "packages-dev": [],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": {
-        "steffengrahl/mini-persistence": 20
-    },
+    "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
