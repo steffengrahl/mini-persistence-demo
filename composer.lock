@@ -1,0 +1,61 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "48ffa54c371144da68d8360d067a549c",
+    "packages": [
+        {
+            "name": "steffengrahl/mini-persistence",
+            "version": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "../package",
+                "reference": "0e92037e0b025def848e8ba1084d501f0cdd3487"
+            },
+            "require": {
+                "ext-pdo": "*",
+                "php": "^8.3"
+            },
+            "require-dev": {
+                "phpstan/phpstan": "^2.0",
+                "phpunit/phpunit": "^11.0",
+                "squizlabs/php_codesniffer": "^3.13"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Steffengrahl\\MiniPersistence\\": "src/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Steffengrahl\\MiniPersistence\\Tests\\": "tests/"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "description": "A minimal persistence library.",
+            "transport-options": {
+                "symlink": true,
+                "relative": true
+            }
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {
+        "steffengrahl/mini-persistence": 20
+    },
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {
+        "php": "^8.3",
+        "ext-pdo": "*"
+    },
+    "platform-dev": {},
+    "plugin-api-version": "2.11.0"
+}
